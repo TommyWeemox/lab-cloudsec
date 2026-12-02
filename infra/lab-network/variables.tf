@@ -44,8 +44,8 @@ variable "enable_firewall" {
 
 variable "vm_size" {
   type        = string
-  description = "Taille de la VM de test. À adapter si la taille est indisponible pour l'abonnement dans la région."
-  default     = "Standard_B2ats_v2"
+  description = "Taille de la VM de test. Famille Dlsv6 : quota disponible en France Central (Basv2 à 0, B2s sans capacité). Exige le contrôleur NVMe."
+  default     = "Standard_D2ls_v6"
 }
 
 variable "admin_username" {

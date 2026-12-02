@@ -39,6 +39,9 @@ resource "azurerm_linux_virtual_machine" "test" {
   network_interface_ids = [azurerm_network_interface.test[0].id]
   admin_username        = var.admin_username
 
+  # Les tailles v6 n'acceptent que le contrôleur de disque NVMe.
+  disk_controller_type = "NVMe"
+
   # Authentification par clé uniquement : aucun mot de passe n'existe.
   disable_password_authentication = true
   admin_ssh_key {
@@ -54,7 +57,7 @@ resource "azurerm_linux_virtual_machine" "test" {
 
   os_disk {
     caching              = "ReadWrite"
-    storage_account_type = "Standard_LRS"
+    storage_account_type = "StandardSSD_LRS"
   }
 
   source_image_reference {
