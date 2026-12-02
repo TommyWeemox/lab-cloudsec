@@ -82,4 +82,4 @@ az group list --query "[?tags.lifecycle=='ephemeral'].name" -o tsv   # doit êtr
 
 ## Coût indicatif
 
-Réseaux, NSG, ASG et Bastion Developer : gratuits. VM B2ats_v2 : quelques centimes de l'heure. Azure Firewall Basic : environ 0,40 € de l'heure plus deux IP publiques. Une session complète : environ 1 €.
+Réseaux, NSG, ASG et Bastion Developer : gratuits. VM D2ls_v6 : environ 0,09 € de l'heure. Azure Firewall Basic : environ 0,40 € de l'heure plus deux IP publiques. Une session complète : environ 1 €.

@@ -9,7 +9,7 @@ output "resource_groups" {
 
 output "vnets" {
   description = "Réseaux virtuels et leur plage."
-  value       = { for k, v in azurerm_virtual_network.this : v.name => v.address_space[0] }
+  value       = { for k, v in azurerm_virtual_network.this : v.name => one(v.address_space) }
 }
 
 output "vm_name" {
