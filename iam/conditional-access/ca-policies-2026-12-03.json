@@ -1,0 +1,253 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies",
+  "value": [
+    {
+      "id": "972d48a2-63a4-4868-a240-028522d4da6a",
+      "templateId": "0b2282f9-2862-4178-88b5-d79340b36cb8",
+      "displayName": "Bloquer l’authentification héritée",
+      "createdDateTime": "2026-11-21T09:39:15.9256734Z",
+      "modifiedDateTime": "2026-11-21T09:40:09.3713655Z",
+      "state": "enabledForReportingButNotEnforced",
+      "deletedDateTime": null,
+      "sessionControls": null,
+      "conditions": {
+        "userRiskLevels": [],
+        "signInRiskLevels": [],
+        "clientAppTypes": [
+          "exchangeActiveSync",
+          "other"
+        ],
+        "servicePrincipalRiskLevels": [],
+        "insiderRiskLevels": null,
+        "platforms": null,
+        "locations": null,
+        "devices": null,
+        "clientApplications": null,
+        "authenticationFlows": null,
+        "applications": {
+          "includeApplications": [
+            "All"
+          ],
+          "excludeApplications": [],
+          "includeUserActions": [],
+          "includeAuthenticationContextClassReferences": [],
+          "applicationFilter": null
+        },
+        "users": {
+          "includeUsers": [
+            "All"
+          ],
+          "excludeUsers": [
+            "64d31d04-94ba-4d63-9db1-9a0a23d4a6b8"
+          ],
+          "includeGroups": [],
+          "excludeGroups": [
+            "09b28035-b6e6-42fa-83db-7035fab32c9f"
+          ],
+          "includeRoles": [],
+          "excludeRoles": [],
+          "includeGuestsOrExternalUsers": null,
+          "excludeGuestsOrExternalUsers": null
+        }
+      },
+      "grantControls": {
+        "operator": "OR",
+        "builtInControls": [
+          "block"
+        ],
+        "customAuthenticationFactors": [],
+        "termsOfUse": [],
+        "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('972d48a2-63a4-4868-a240-028522d4da6a')/grantControls/authenticationStrength/$entity",
+        "authenticationStrength": null
+      }
+    },
+    {
+      "id": "e29e9fcf-399f-4f21-8666-f3b0df6e09a9",
+      "templateId": "a3d0a415-b068-4326-9251-f9cdf9feeb64",
+      "displayName": "Exiger l’authentification multifacteur pour tous les utilisateurs",
+      "createdDateTime": "2026-11-21T09:41:24.5771986Z",
+      "modifiedDateTime": "2026-11-21T09:42:07.8978853Z",
+      "state": "enabledForReportingButNotEnforced",
+      "deletedDateTime": null,
+      "sessionControls": null,
+      "conditions": {
+        "userRiskLevels": [],
+        "signInRiskLevels": [],
+        "clientAppTypes": [
+          "all"
+        ],
+        "servicePrincipalRiskLevels": [],
+        "insiderRiskLevels": null,
+        "platforms": null,
+        "locations": null,
+        "devices": null,
+        "clientApplications": null,
+        "authenticationFlows": null,
+        "applications": {
+          "includeApplications": [
+            "All"
+          ],
+          "excludeApplications": [],
+          "includeUserActions": [],
+          "includeAuthenticationContextClassReferences": [],
+          "applicationFilter": null
+        },
+        "users": {
+          "includeUsers": [
+            "All"
+          ],
+          "excludeUsers": [
+            "64d31d04-94ba-4d63-9db1-9a0a23d4a6b8"
+          ],
+          "includeGroups": [],
+          "excludeGroups": [
+            "09b28035-b6e6-42fa-83db-7035fab32c9f"
+          ],
+          "includeRoles": [],
+          "excludeRoles": [
+            "d29b2b05-8046-44ba-8758-1e26182fcf32"
+          ],
+          "includeGuestsOrExternalUsers": null,
+          "excludeGuestsOrExternalUsers": null
+        }
+      },
+      "grantControls": {
+        "operator": "OR",
+        "builtInControls": [
+          "mfa"
+        ],
+        "customAuthenticationFactors": [],
+        "termsOfUse": [],
+        "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('e29e9fcf-399f-4f21-8666-f3b0df6e09a9')/grantControls/authenticationStrength/$entity",
+        "authenticationStrength": null
+      }
+    },
+    {
+      "id": "5e740c16-0908-43fe-aef7-7df7d77baa44",
+      "templateId": "c7503427-338e-4c5e-902d-abe252abfb43",
+      "displayName": "Exiger l’authentification multifacteur pour certains administrateurs",
+      "createdDateTime": "2026-11-21T10:40:19.3541364Z",
+      "modifiedDateTime": "2026-11-21T10:43:06.9579763Z",
+      "state": "enabledForReportingButNotEnforced",
+      "deletedDateTime": null,
+      "sessionControls": null,
+      "conditions": {
+        "userRiskLevels": [],
+        "signInRiskLevels": [],
+        "clientAppTypes": [
+          "all"
+        ],
+        "servicePrincipalRiskLevels": [],
+        "insiderRiskLevels": null,
+        "platforms": null,
+        "locations": null,
+        "devices": null,
+        "clientApplications": null,
+        "authenticationFlows": null,
+        "applications": {
+          "includeApplications": [
+            "All"
+          ],
+          "excludeApplications": [],
+          "includeUserActions": [],
+          "includeAuthenticationContextClassReferences": [],
+          "applicationFilter": null
+        },
+        "users": {
+          "includeUsers": [],
+          "excludeUsers": [
+            "64d31d04-94ba-4d63-9db1-9a0a23d4a6b8"
+          ],
+          "includeGroups": [],
+          "excludeGroups": [],
+          "includeRoles": [
+            "62e90394-69f5-4237-9190-012177145e10",
+            "e8611ab8-c189-46e8-94e1-60213ab1f814",
+            "194ae4cb-b126-40b2-bd5b-6091b380977d",
+            "b1be1c3e-b65d-4f19-8427-f6fa0d97feb9",
+            "dd13091a-6207-4fc0-82ba-3641e056ab95"
+          ],
+          "excludeRoles": [],
+          "includeGuestsOrExternalUsers": null,
+          "excludeGuestsOrExternalUsers": null
+        }
+      },
+      "grantControls": {
+        "operator": "OR",
+        "builtInControls": [
+          "mfa"
+        ],
+        "customAuthenticationFactors": [],
+        "termsOfUse": [],
+        "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('5e740c16-0908-43fe-aef7-7df7d77baa44')/grantControls/authenticationStrength/$entity",
+        "authenticationStrength": null
+      }
+    },
+    {
+      "id": "86cef51a-4e22-4206-ad28-1eb1d2a0b25e",
+      "templateId": null,
+      "displayName": "CA04 - Bloquer hors des pays autorisés",
+      "createdDateTime": "2026-11-21T10:52:17.377486Z",
+      "modifiedDateTime": null,
+      "state": "enabledForReportingButNotEnforced",
+      "deletedDateTime": null,
+      "sessionControls": null,
+      "conditions": {
+        "userRiskLevels": [],
+        "signInRiskLevels": [],
+        "clientAppTypes": [
+          "all"
+        ],
+        "servicePrincipalRiskLevels": [],
+        "insiderRiskLevels": null,
+        "platforms": null,
+        "devices": null,
+        "clientApplications": null,
+        "authenticationFlows": null,
+        "applications": {
+          "includeApplications": [
+            "All"
+          ],
+          "excludeApplications": [],
+          "includeUserActions": [],
+          "includeAuthenticationContextClassReferences": [],
+          "applicationFilter": null
+        },
+        "users": {
+          "includeUsers": [
+            "All"
+          ],
+          "excludeUsers": [
+            "64d31d04-94ba-4d63-9db1-9a0a23d4a6b8"
+          ],
+          "includeGroups": [],
+          "excludeGroups": [
+            "09b28035-b6e6-42fa-83db-7035fab32c9f"
+          ],
+          "includeRoles": [],
+          "excludeRoles": [],
+          "includeGuestsOrExternalUsers": null,
+          "excludeGuestsOrExternalUsers": null
+        },
+        "locations": {
+          "includeLocations": [
+            "All"
+          ],
+          "excludeLocations": [
+            "1a5e94c2-8086-41b8-b0bb-2467ac7a478b"
+          ]
+        }
+      },
+      "grantControls": {
+        "operator": "OR",
+        "builtInControls": [
+          "block"
+        ],
+        "customAuthenticationFactors": [],
+        "termsOfUse": [],
+        "authenticationStrength@odata.context": "https://graph.microsoft.com/v1.0/$metadata#identity/conditionalAccess/policies('86cef51a-4e22-4206-ad28-1eb1d2a0b25e')/grantControls/authenticationStrength/$entity",
+        "authenticationStrength": null
+      }
+    }
+  ]
+}
