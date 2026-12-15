@@ -19,7 +19,7 @@ Journal : `docs/sessions/S12.md`.
 | Réseau | Pare-feu du service, private endpoint et zone DNS privée, accès public désactivé |
 | State | Vérification de `stlabtfstate7242f4`, accès réseau public gardé (risque accepté) |
 
-## Séance 2 : Key Vault partie B (S04 B)
+## Séance 2 : Key Vault partie B (S04 B) (faite le 4 décembre en CLI, rejouée en Terraform le 14)
 | Durée | Étape |
 |---|---|
 | 10 min | Correction des exclusions d'accès conditionnel et nouvel export (si pas fait) |
@@ -29,7 +29,9 @@ Journal : `docs/sessions/S12.md`.
 | 15 min | Crypto-shredding : désactiver la clé, constater la perte d'accès aux données, réactiver |
 | 10 min | Defender for Storage sur le compte de test : activation, réglages, alertes possibles, puis désactivation |
 
-## Séance 3 : Azure SQL (S13, janvier)
+## Séance 3 : Azure SQL (S13, faite les 14 et 15 décembre 2026)
+Journal : `docs/sessions/S13.md`. Infra : `infra/lab-data` (Terraform).
+
 | Durée | Étape |
 |---|---|
 | 15 min | Serveur en authentification Entra seule, admin Entra par groupe |
@@ -43,9 +45,10 @@ Journal : `docs/sessions/S12.md`.
 - [x] SAS de délégation refusé sans rôle de données, accepté avec
 - [x] Résolution DNS : IP publique depuis le PC, IP privée depuis la VM
 - [x] Accès public désactivé : VM autorisée, PC refusé
-- [ ] Key Vault joignable uniquement par private endpoint
-- [ ] Compte de stockage chiffré par une CMK, perte d'accès constatée quand la clé est désactivée
-- [ ] Azure SQL sans authentification SQL, audit visible dans Log Analytics
+- [x] Key Vault joignable uniquement par private endpoint (plus ton IP pour Terraform)
+- [x] Compte de stockage chiffré par une CMK ; perte d'accès constatée sur SQL (Key access lost) quand la clé est désactivée
+- [x] Azure SQL sans authentification SQL
+- [ ] Audit SQL visible dans Log Analytics (configuré, aucun événement faute de client)
 
 ## Quiz de fin de sprint (objectif : 4 sur 5)
 1. Quelle différence entre un SAS de compte, un SAS de service et un SAS de délégation
