@@ -24,6 +24,41 @@ Exemples : rg-lab-governance-frc, vnet-lab-hub-frc, kv-lab-core-frc-01, ag-budge
 | Groupe d'actions | ag- | ag-budget-alerts |
 | Identité managée | id- | id-lab-github-oidc |
 | IP publique | pip- | pip-lab-bastion-frc |
+| Private endpoint | pe- | pe-sql-lab-data |
+| Zone DNS privée | (nom imposé) | privatelink.database.windows.net |
+| Serveur SQL / base | sql- / sqldb- | sql-lab-data-rnsp, sqldb-lab-app |
+| Plan App Service | asp- | asp-lab-app-frc |
+| Web App | app- | app-lab-juice-tr12 |
+| Function App | func- | func-lab-kestrel-tr12 |
+| Container Instances | aci- | aci-lab-juice |
+| Application Gateway | agw- | agw-lab-waf |
+| Policy WAF | wafpol- | wafpol-lab |
+| Event Hub (namespace / hub) | evhns- / evh- | evhns-lab-siem-frc, evh-siem-logs |
+| IP Group (Azure Firewall) | ipg- | ipg-blacklist |
+| Paramètre de diagnostic | diag- | diag-agw-waf, diag-sql-audit |
+| Clé Key Vault | (rôle) | cmk-data |
+
+Pour les sous-ressources d'une Application Gateway : `pool-` (backend pool), `lst-`
+(listener, avec protocole et port), `rule-` (routing rule), `bs-` (backend settings,
+avec port).
+
+### Logique du schéma
+
+| Segment | Rôle | Exemples |
+|---|---|---|
+| type | Dit ce qu'est la ressource, avant même de l'ouvrir | rg, vnet, kv, agw |
+| projet | Rattache au lab et sépare d'un autre environnement | lab |
+| rôle | Dit à quoi elle sert | network, data, platform, juice, waf |
+| région | Évite les doublons multi-région, et lie la ressource au VNet de même région | frc |
+| instance ou suffixe | Rend unique un nom global, ou distingue plusieurs copies | 01, rnsp (aléatoire Terraform), tr12 |
+
+Pourquoi c'est utile en sécurité : un nom lisible permet de repérer d'un coup d'œil, dans
+un log ou une alerte, une ressource hors convention (créée à la main, par un attaquant ou
+par erreur), et d'écrire des règles ou des requêtes KQL par préfixe.
+
+Suffixe aléatoire : les noms globaux (Key Vault, stockage, SQL, Function, Web App) sont
+uniques dans tout Azure, et un coffre supprimé reste réservé pendant sa rétention. Terraform
+ajoute donc un suffixe aléatoire (`random_string`) qui change à chaque cycle.
 
 Contraintes à retenir :
 - Stockage : 3 à 24 caractères, minuscules et chiffres uniquement, nom unique dans tout Azure.
