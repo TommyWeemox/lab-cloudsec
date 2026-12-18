@@ -21,7 +21,9 @@ Journal : `docs/sessions/S14.md`. Infra : `infra/lab-app`.
 | WAF | App Gateway WAF_v2, policy en Prevention (DRS et Bot Manager), custom rule IPMatch |
 | Logs | Diagnostic settings en tables dédiées, KQL sur `AGWFirewallLogs` |
 
-## Séance 2 : API Management et Logic Apps
+## Séance 2 : API Management et Logic Apps (faite le 18 décembre 2026)
+Journal : `docs/sessions/S15.md`. Logic App vue en théorie, workflow reporté au sprint Sentinel.
+
 | Durée | Étape |
 |---|---|
 | 10 min | APIM en tier Consumption |
@@ -39,8 +41,8 @@ Accès conditionnel (avant le 21 décembre), QCM de fin de sprint, récap, merge
 - [x] Décisions du WAF visibles en KQL
 - [ ] App Service : identité managée, Key Vault reference, Easy Auth, access restrictions
       (bloqué par le quota, demande à faire)
-- [ ] API protégée par jeton Entra et limitation de débit
-- [ ] Automatisation par Logic App sans secret
+- [x] API protégée par jeton Entra et limitation de débit
+- [ ] Automatisation par Logic App sans secret (reportée au sprint Sentinel)
 
 ## Quiz de fin de sprint (objectif : 4 sur 5)
 1. Pourquoi une App Gateway en Standard_v2 ne protège-t-elle pas l'appli ?
